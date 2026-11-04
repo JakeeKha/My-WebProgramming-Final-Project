@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | JiNKS</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+    <header>
+        <h1>JiNKS</h1>
+        <a class="loginbutton" href="login.html">Login</a>
+    </header>
+
+    <nav>
+        <a href="../homepage.html">Home</a>
+            <details>
+                <summary>Categories</summary>
+                    <a href="../videogamelisting/videogame.html">Video Games</a>
+                    <a href="books.html">Books</a>
+                    <a href="Resto.html">Restaurants</a>
+                    <a href="films.html">Films</a>
+            </details>
+            <a href="Myreviews.html">My Reviews</a>
+            <a href="aboutus.html">About Us</a>
+        </nav>
+
+    <main class="login-main">
+        <section class="loginpanel">
+            <h1 id="login-title">Log In</h1>
+            <form action="loginsubmit.html" method="post">
+                <div class="login-field">
+                    <label for="username">Username / Email:</label>
+                    <input type="text" id="username" name="username" value="johndoe@example.com">
+                </div>
+                <div class="login-field">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" value="Secret Password">
+                </div>
+                <button class="login-submit" type="submit">Log In</button>
+            </form>
+            <p class="register-prompt">Not a member? <a href="register.html">Register</a></p>
+        </section>
+    </main>
+</body>
+</html>
