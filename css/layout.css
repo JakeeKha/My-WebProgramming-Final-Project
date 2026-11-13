@@ -1,0 +1,114 @@
+
+
+body {
+    margin: 0;
+    color: black;
+    background: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    position: relative;
+    display: flex;
+    min-height: 54px;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 12px;
+    background-color: goldenrod;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+header .loginbutton {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    padding: 3px 14px;
+    background: gray;
+    color: black;
+    font-size: 11px;
+    line-height: 1.2;
+    text-decoration: none;
+}
+
+.siteNav {
+    display: flex;
+    min-height: 72px;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 8px 24px;
+    background: #ffbf00;
+}
+
+.siteNav h2 {
+    margin: 0 auto 0 0;
+    font-size: 28px;
+    color: red
+}
+
+.siteNav a:not(.categoryMenu a),
+.siteNav details {
+    position: relative;
+    color: black;
+    font-size: 16px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.siteNav summary {
+    cursor: pointer;
+    list-style: none;
+}
+
+.siteNav summary::after {
+    display: inline-block;
+    margin-left: 5px;
+    border-top: 9px solid black;
+    border-right: 7px solid transparent;
+    border-left: 7px solid transparent;
+    content: "";
+    vertical-align: middle;
+}
+
+.categoryMenu {
+    position: absolute;
+    z-index: 1;
+    top: 100%;
+    left: 0;
+    display: flex;
+    min-width: 100%;
+    flex-direction: column;
+    background: #ffbf00;
+    box-shadow: 0 2px 4px black;
+}
+
+.categoryMenu a {
+    padding: 9px 14px;
+    color: black;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.categoryMenu a:hover {
+    background: #ffdc00;
+}
+
+footer {
+
+    margin-top: 10px;
+
+    text-align: center;
+
+    background-color: black;
+
+    color: white;
+
+    padding: 10px;
+
+}

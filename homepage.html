@@ -4,28 +4,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video Game Listing | JiNKS</title>
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
 </head>
 <body>
     <header>
         <h1>JiNKS</h1>
         <a class="loginbutton" href="user-account/login.html">Login</a>
     </header>
-    <nav>
-            <a href="../homepage.html">Home</a>
-                <details>
-                    <summary>Categories</summary>
-                        <a href="videogamelisting/videogame.html">Video Games</a>
-                        <a href="books.html">Books</a>
-                        <a href="Resto.html">Restaurants</a>
-                        <a href="films.html">Films</a>
-                </details>
-                <a href="myreviews.html">My Reviews</a>
-                <a href="aboutus.html">About Us</a>
-        </nav>
+    <nav class="siteNav">
+        <h2>Home</h2>
+        <a href="homepage.html">Home</a>
+        <details>
+            <summary>Categories</summary>
+            <div class="categoryMenu">
+                <a href="videogamelisting/videogame.html">Video Games</a>
+                <a href="books.html">Books</a>
+                <a href="Resto.html">Restaurants</a>
+                <a href="films.html">Films</a>
+            </div>
+        </details>
+        <a href="myreviews.html">My Reviews</a>
+        <a href="aboutus.html">About us</a>
+    </nav>
 
     <main>
-        <section class="Welcome">
+        <section>
             <h1>Welcome to JiNKS</h1>
             <p>See what everyone feels about anything!</p>
             <p>I'm not sure what to add in this part because we assigned only Natalie to do this and

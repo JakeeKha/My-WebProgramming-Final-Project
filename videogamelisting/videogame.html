@@ -4,64 +4,92 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Video Game Listing | JiNKS</title>
-    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/layout.css">
+    <link rel="stylesheet" href="../css/componentsforvideogame.css">
 </head>
 <body>
     <header>
         <h1>JiNKS</h1>
         <a class="loginbutton" href="../user-account/login.html">Login</a>
     </header>
-    <nav>
-            <a href="../homepage.html">Home</a>
-                <details>
-                    <summary>Categories</summary>
-                        <a href="videogame.html">Video Games</a>
-                        <a href="books.html">Books</a>
-                        <a href="Resto.html">Restaurants</a>
-                        <a href="films.html">Films</a>
-                </details>
-                <a href="myreviews.html">My Reviews</a>
-                <a href="aboutus.html">About Us</a>
-        </nav>
-
-    <main>
+    
+    <nav class="siteNav">
         <h2>Video Games</h2>
+        <a href="../homepage.html">Home</a>
+        <details>
+            <summary>Categories</summary>
+            <div class="categoryMenu">
+                <a href="videogame.html">Video Games</a>
+                <a href="../books.html">Books</a>
+                <a href="../Resto.html">Restaurants</a>
+                <a href="../films.html">Films</a>
+            </div>
+        </details>
+        <a href="../myreviews.html">My Reviews</a>
+        <a href="../aboutus.html">About us</a>
+    </nav>
 
+    <main class="gameListing">
         <form action="search.html" method="post">
-            <button type="search">Search</button>
+            <button type="submit">Search</button>
             <input type="text" id="gamesearch" name="gamesearch" placeholder="Search games...">
         </form>
 
-        <section class="games-list">
+        <section class="gamesList">
             <article>
-                <a href="videogametype1.html"><img src="../images/oriandthewillofthewispimage.jpg" alt="Ori and the Will of the Wisps"></a>
-                <h2>Ori and the Will of the Wisps (2026)</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype1.html">
+                    <img src="../images/oriandthewillofthewispimage.jpg" alt="Ori and the Will of the Wisps">
+                    <div class="gamecardtext">
+                        <h3>Ori and the Will of the Wisps (2026)</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
             <article>
-                <a href="videogametype2.html">Image here</a>
-                <h2>Game Title 2</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype2.html">
+                    <img src="../images/payday2image.jpg" alt="Payday 2">
+                    <div class="gamecardtext">
+                        <h3>Payday 2</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
             <article>
-                <a href="videogametype3.html">Image here</a>
-                <h2>Game Title 3</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype3.html">
+                    <img src="../images/leftfordead2image.jpg" alt="Left 4 Dead 2">
+                    <div class="gamecardtext">
+                        <h3>Left 4 Dead 2</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
             <article>
-                <a href="videogametype4.html">Image here</a>
-                <h2>Game Title 4</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype4.html">
+                    <img src="../images/ultrakillimage.jpg" alt="ULTRAKILL">
+                    <div class="gamecardtext">
+                        <h3>ULTRAKILL</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
             <article>
-                <a href="videogametype5.html">Image here</a>
-                <h2>Game Title 5</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype5.html">
+                    <img src="../images/pizzatowerimage.jpg" alt="Pizza Tower">
+                    <div class="gamecardtext">
+                        <h3>Pizza Tower</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
             <article>
-                <a href="videogametype6.html">Image here</a>
-                <h2>Game Title 6</h2>
-                <p class="reviewscore">★ # out of 10</p>
+                <a href="videogametype6.html">
+                    <img src="../images/minecraftimage.jpg" alt="Minecraft">
+                    <div class="gamecardtext">
+                        <h3>Minecraft</h3>
+                        <p class="reviewscore">★ # out of 10</p>
+                    </div>
+                </a>
             </article>
         </section>
         <footer>

@@ -1,0 +1,97 @@
+.gamepage {
+    padding: 24px;
+    background: url('../images/oriandthewillofthewispbackgroundimage.jpg') no-repeat center center;
+    background-size: cover; 
+}
+
+.gamedetails {
+    display: grid;
+    max-width: 1100px;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    margin: 0 auto;
+    background: gold;
+    padding-bottom: 24px;
+    border-bottom: 4px solid goldenrod;
+}
+
+.gameimage img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+}
+
+.gameinfo {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-content: start;
+    gap: 12px;
+}
+
+.gameinfo h1 {
+    font-size: 28px;
+}
+
+.gameratings {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviewscoreinpage {
+    white-space: nowrap;
+}
+
+.agerating {
+    padding: 8px 12px;
+    border: 1px solid black;
+}
+
+.gameinfo h2 {
+    grid-column: span 2;
+}
+
+.gamedescription {
+    grid-column: span 2;
+    min-height: 100px;
+    padding: 12px;
+    border: 1px solid black;
+}
+
+.reviewssection {
+    max-width: 1100px;
+    margin: 24px auto 0;
+    background: gold;
+}
+
+.reviewsheading h2 {
+    margin-bottom: 12px;
+}
+
+.writereview {
+    display: block;
+    margin-bottom: 20px;
+    padding: 14px;
+    background: black;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+.reviewslist {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.reviewcard {
+    min-height: 130px;
+    padding: 12px;
+    border: 1px solid #999;
+    background: #f2f2f2;
+}
+
+.individualscore {
+    margin: 8px 0;
+}
