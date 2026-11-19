@@ -52,7 +52,7 @@ header .loginbutton {
     color: red
 }
 
-.siteNav a:not(.categoryMenu a),
+.siteNav a,
 .siteNav details {
     position: relative;
     color: black;
@@ -96,7 +96,7 @@ header .loginbutton {
 }
 
 .categoryMenu a:hover {
-    background: #ffdc00;
+    background: goldenrod;
 }
 
 footer {

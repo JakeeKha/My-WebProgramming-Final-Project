@@ -1,0 +1,92 @@
+.gamedetails {
+    display: flex;
+    width: 90%;
+    flex-wrap: wrap;
+    padding: 24px;
+}
+
+.gameimage {
+    flex: 0 0 220px;
+}
+
+.gameinfo {
+    display: flex;
+    flex: 1 1 400px;
+    flex-wrap: wrap;
+}
+
+.gameinfo h1 {
+    width: 100%;
+}
+
+.gameratings {
+    flex-wrap: wrap;
+}
+
+.gameinfo h2, .gamedescription {
+    width: 100%;
+}
+
+.reviewssection {
+    width: 90%;
+    padding: 24px;
+}
+
+.reviewsheading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.reviewsheading h2 {
+    margin-bottom: 0;
+}
+
+.writereview {
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+}
+
+.reviewslist {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.reviewcard {
+    flex: 1 1 20%;
+    min-width: 0;
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+    .gameimage {
+        flex-basis: 30%;
+    }
+
+    .gameinfo {
+        flex-basis: 60%;
+    }
+
+    .reviewcard {
+        flex-basis: 40%;
+    }
+}
+
+@media (max-width: 599px) {
+    .gamepage {
+        padding: 16px;
+    }
+
+    .gamedetails, .reviewssection {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .gameimage, .gameinfo, .reviewcard {
+        flex-basis: 100%;
+    }
+}
