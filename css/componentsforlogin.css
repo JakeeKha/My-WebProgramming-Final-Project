@@ -33,3 +33,15 @@
 .containerlogin p {
     text-align: center;
 }
+
+#login-message.is-error {
+    color: #b00020;
+}
+
+#login-message.is-success {
+    color: #176b2c;
+}
+
+#login-message:focus {
+    outline: 2px solid currentColor;
+}

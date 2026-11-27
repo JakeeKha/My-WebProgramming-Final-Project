@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="../css/componentsforvideogametype1.css">
     <link rel="stylesheet" href="../css/responsivelayout.css">
     <link rel="stylesheet" href="../css/responsivevideogametype1.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pagesforjs/videogametypejs.js" defer></script>
 </head>
 <body>
     <header>
+        <button class="menu-toggle" type="button">Menu</button>
         <h1>JiNKS</h1>
         <a class="loginbutton" href="../user-account/login.html">Login</a>
     </header>
     
-    <nav class="siteNav">
+    <nav class="siteNav" id="site-navigation">
         <h2>Ori and the Will of the Wisps</h2>
         <a href="../homepage.html">Home</a>
         <details>
@@ -54,9 +57,10 @@
         <section class="reviewssection">
             <div class="reviewsheading">
                 <h2 id="reviewstitle">User Reviews</h2>
+                <button type="button" data-reviews-toggle>Hide reviews</button>
                 <a class="writereview" href="../myreviews.html">Write a review</a>
             </div>
-            <div class="reviewslist">
+            <div class="reviewslist" id="reviews-list">
                 <article class="reviewcard">
                     <h3>Review 1</h3>
                     <p class="individualscore">★ 9/10</p>

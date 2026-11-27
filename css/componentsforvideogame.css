@@ -21,6 +21,12 @@
     font: inherit;
 }
 
+.gameListing form label {
+    align-self: center;
+    padding: 10px 12px;
+    color: white;
+}
+
 .gameListing form button {
     order: 1;
     padding: 10px 16px;

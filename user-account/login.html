@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="../css/componentsforlogin.css">
     <link rel="stylesheet" href="../css/responsivelayout.css">
     <link rel="stylesheet" href="../css/responsivelogin.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pagesforjs/loginjs.js" defer></script>
 </head>
 <body>
     <header>
+        <button class="menu-toggle" type="button">Menu</button>
         <h1>JiNKS</h1>
         <a class="loginbutton" href="login.html">Login</a>
     </header>
     
-    <nav class="siteNav">
+    <nav class="siteNav" id="site-navigation">
         <h2>Login</h2>
         <a href="../homepage.html">Home</a>
         <details>
@@ -35,16 +38,18 @@
     <main>
         <section class="containerlogin">
             <h1 id="login-title">Log In</h1>
-            <form action="loginsubmit.html" method="post">
+            <form action="loginsubmit.html" method="post" data-login-form novalidate>
                 <div>
                     <label for="username">Username / Email:</label>
-                    <input type="text" id="username" name="username" value="johndoe@example.com">
+                    <input type="text" id="username" name="username" autocomplete="username" required>
                 </div>
                 <div>
                     <label for="password">Password:</label>
-                    <input type="password" id="password" name="password" value="Secret Password">
+                    <input type="password" id="password" name="password" autocomplete="current-password" required>
+                    <button type="button" data-password-toggle>Show password</button>
                 </div>
                 <button type="submit">Log In</button>
+                <p id="login-message" tabindex="-1"></p>
             </form>
             <p>Not a member? <a href="register.html">Register</a></p>
         </section>

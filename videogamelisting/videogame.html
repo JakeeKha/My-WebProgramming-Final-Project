@@ -9,14 +9,17 @@
     <link rel="stylesheet" href="../css/componentsforvideogame.css">
     <link rel="stylesheet" href="../css/responsivelayout.css">
     <link rel="stylesheet" href="../css/responsivevideogame.css">
+    <script src="../js/main.js" defer></script>
+    <script src="../js/pagesforjs/videogamejs.js" defer></script>
 </head>
 <body>
     <header>
+        <button class="menu-toggle" type="button">Menu</button>
         <h1>JiNKS</h1>
         <a class="loginbutton" href="../user-account/login.html">Login</a>
     </header>
     
-    <nav class="siteNav">
+    <nav class="siteNav" id="site-navigation">
         <h2>Video Games</h2>
         <a href="../homepage.html">Home</a>
         <details>
@@ -35,8 +38,10 @@
     <main class="gameListing">
         <form action="search.html" method="post">
             <button type="submit">Search</button>
-            <input type="text" id="gamesearch" name="gamesearch" placeholder="Search games...">
+            <label for="gamesearch">Search games:</label>
+            <input type="search" id="gamesearch" name="gamesearch" placeholder="Search games...">
         </form>
+        <p id="game-search-status" class="is-hidden"></p>
 
         <section class="gamesList">
             <article>

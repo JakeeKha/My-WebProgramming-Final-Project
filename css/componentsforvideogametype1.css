@@ -81,6 +81,10 @@
     gap: 16px;
 }
 
+.reviewslist.is-hidden {
+    display: none;
+}
+
 .reviewcard {
     min-height: 130px;
     padding: 12px;
