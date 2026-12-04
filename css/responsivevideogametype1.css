@@ -90,3 +90,7 @@
         flex-basis: 100%;
     }
 }
+
+.gamepage {
+    padding-bottom: 0;
+}

@@ -14,13 +14,14 @@ header {
     align-items: center;
     justify-content: center;
     padding: 4px 12px;
-    background-color: goldenrod;
+    background-color: #0d0c0c;
 }
 
 header h1 {
     margin: 0;
     font-size: 20px;
     font-weight: 400;
+    color: #e50914;
 }
 
 header .loginbutton {
@@ -28,8 +29,8 @@ header .loginbutton {
     top: 3px;
     right: 3px;
     padding: 3px 14px;
-    background: gray;
-    color: black;
+    background: #1a1a1a;
+    color: white;
     font-size: 11px;
     line-height: 1.2;
     text-decoration: none;
@@ -43,19 +44,19 @@ header .loginbutton {
     flex-wrap: wrap;
     gap: 24px;
     padding: 8px 24px;
-    background: #ffbf00;
+    background: #0d0c0c;
 }
 
 .siteNav h2 {
     margin: 0 auto 0 0;
     font-size: 28px;
-    color: red
+    color: #e50914;
 }
 
 .siteNav a,
 .siteNav details {
     position: relative;
-    color: black;
+    color: white;
     font-size: 16px;
     text-decoration: none;
     white-space: nowrap;
@@ -69,7 +70,7 @@ header .loginbutton {
 .siteNav summary::after {
     display: inline-block;
     margin-left: 5px;
-    border-top: 9px solid black;
+    border-top: 9px solid white;
     border-right: 7px solid transparent;
     border-left: 7px solid transparent;
     content: "";
@@ -84,31 +85,37 @@ header .loginbutton {
     display: flex;
     min-width: 100%;
     flex-direction: column;
-    background: #ffbf00;
+    background: #171717;
     box-shadow: 0 2px 4px black;
 }
 
 .categoryMenu a {
     padding: 9px 14px;
-    color: black;
+    color: white;
     text-decoration: none;
     white-space: nowrap;
 }
 
 .categoryMenu a:hover {
-    background: goldenrod;
+    background: #292929;
 }
 
 footer {
-
-    margin-top: 10px;
-
-    text-align: center;
-
-    background-color: black;
-
+    min-height: 160px;
+    margin-top: 0;
+    padding: 32px 16px;
+    background-color: #111;
     color: white;
+}
 
-    padding: 10px;
+.footerNav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
 
+.footerNav a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
 }

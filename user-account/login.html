@@ -38,24 +38,33 @@
     <main>
         <section class="containerlogin">
             <h1 id="login-title">Log In</h1>
-            <form action="loginsubmit.html" method="post" data-login-form novalidate>
+            <form data-login-form novalidate>
                 <div>
                     <label for="username">Username / Email:</label>
-                    <input type="text" id="username" name="username" autocomplete="username" required>
+                    <div class="form-field-control">
+                        <input type="text" id="username" name="username" autocomplete="username" required>
+                    </div>
                 </div>
                 <div>
                     <label for="password">Password:</label>
-                    <input type="password" id="password" name="password" autocomplete="current-password" required>
-                    <button type="button" data-password-toggle>Show password</button>
+                    <div class="form-field-control">
+                        <input type="password" id="password" name="password" autocomplete="current-password" required>
+                        <small>Use at least 8 characters, including an uppercase letter, a lowercase letter, and a number.</small>
+                        <button type="button" data-password-toggle>Show password</button>
+                    </div>
                 </div>
                 <button type="submit">Log In</button>
                 <p id="login-message" tabindex="-1"></p>
             </form>
+            <button type="button" id="clear-session">Clear saved username</button>
             <p>Not a member? <a href="register.html">Register</a></p>
         </section>
-        <footer>
-            <p>&copy; 2026 JiNKS. All rights reserved.</p>
-        </footer>
     </main>
+    <footer>
+        <nav class="footerNav">
+            <a href="faq.html">FAQ</a>
+            <a href="contact.html">Contact us</a>
+        </nav>
+    </footer>
 </body>
 </html>

@@ -17,20 +17,11 @@ function toggleMenu() {
     }
 }
 
-function closeMenuAfterLinkClick(event) {
-    if (event.target.tagName === "A") {
-        closeMenu();
-    }
-}
-
-function closeMenuOnEscape(event) {
-    if (event.key === "Escape") {
-        closeMenu();
-    }
-}
-
 if (menuToggle && siteNav) {
     menuToggle.addEventListener("click", toggleMenu);
-    siteNav.addEventListener("click", closeMenuAfterLinkClick);
-    document.addEventListener("keydown", closeMenuOnEscape);
+
+    const navLinks = siteNav.querySelectorAll("a");
+    for (let i = 0; i < navLinks.length; i++) {
+        navLinks[i].addEventListener("click", closeMenu);
+    }
 }

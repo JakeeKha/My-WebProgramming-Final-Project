@@ -4,12 +4,12 @@
     background-size: cover;
 }
 
-.gameListing form {
+.gameListing .gameSearch {
     width: 90%;
     min-height: 44px;
 }
 
-.gameListing form input, .gameListing form button {
+.gameListing .gameSearch input, .gameListing .gameSearch button {
     min-height: 44px;
 }
 

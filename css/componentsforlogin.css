@@ -11,12 +11,19 @@
     text-align: center;
 }
 
-.containerlogin form div {
+.containerlogin form > div {
     display: grid;
     grid-template-columns: 150px 1fr;
     align-items: center;
     gap: 12px;
     margin-bottom: 16px;
+}
+
+.form-field-control {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 6px;
 }
 
 .containerlogin form input {
@@ -28,6 +35,12 @@
     display: block;
     margin-left: auto;
     padding: 9px 18px;
+}
+
+.containerlogin > #clear-session {
+    display: block;
+    margin: 0 auto 12px;
+    padding: 8px 12px;
 }
 
 .containerlogin p {

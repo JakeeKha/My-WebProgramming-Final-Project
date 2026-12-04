@@ -1,0 +1,68 @@
+[
+    {
+        "id": "ori",
+        "title": "Ori and the Will of the Wisps",
+        "year": "2026",
+        "image": "../images/oriandthewillofthewispimage.jpg",
+        "alt": "Ori and the Will of the Wisps",
+        "score": "★ # out of 10",
+        "ageRating": "E",
+        "description": "Ori and the Will of the Wisps is a platform-adventure Metroidvania video game developed by Moon Studios and published by Xbox Game Studios. It is the sequel to Ori and the Blind Forest (2015).",
+        "href": "videogametype1.html"
+    },
+    {
+        "id": "payday2",
+        "title": "Payday 2",
+        "year": "",
+        "image": "../images/payday2image.jpg",
+        "alt": "Payday 2",
+        "score": "★ # out of 10",
+        "ageRating": "",
+        "description": "",
+        "href": "videogametype2.html"
+    },
+    {
+        "id": "left4dead2",
+        "title": "Left 4 Dead 2",
+        "year": "",
+        "image": "../images/leftfordead2image.jpg",
+        "alt": "Left 4 Dead 2",
+        "score": "★ # out of 10",
+        "ageRating": "",
+        "description": "",
+        "href": "videogametype3.html"
+    },
+    {
+        "id": "ultrakill",
+        "title": "ULTRAKILL",
+        "year": "",
+        "image": "../images/ultrakillimage.jpg",
+        "alt": "ULTRAKILL",
+        "score": "★ # out of 10",
+        "ageRating": "",
+        "description": "",
+        "href": "videogametype4.html"
+    },
+    {
+        "id": "pizzatower",
+        "title": "Pizza Tower",
+        "year": "",
+        "image": "../images/pizzatowerimage.jpg",
+        "alt": "Pizza Tower",
+        "score": "★ # out of 10",
+        "ageRating": "",
+        "description": "",
+        "href": "videogametype5.html"
+    },
+    {
+        "id": "minecraft",
+        "title": "Minecraft",
+        "year": "",
+        "image": "../images/minecraftimage.jpg",
+        "alt": "Minecraft",
+        "score": "★ # out of 10",
+        "ageRating": "",
+        "description": "",
+        "href": "videogametype6.html"
+    }
+]
